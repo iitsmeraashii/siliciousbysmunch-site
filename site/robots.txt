@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://siliciousbysmunch.com/sitemap.xml

@@ -1,0 +1,503 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Silicious by smunch · Fresh food, made to order in Noida</title>
+<meta name="claude:search" content="Restaurant website for a Noida takeaway kitchen. A deep teal hero holds a 3D wooden table of real dishes that turns as you scroll, with one line per turn. Below: a word-by-word intro line, chef's picks that slide sideways, a full menu with takeaway and delivery prices and a WhatsApp order basket, the story, catering for 15 to 100 guests and a find-us section. Like a premium restaurant landing page.">
+<meta name="description" content="Fresh pizzas, momos, rolls, Indo-Chinese and tikkas, cooked to order in Noida. Order on WhatsApp. Catering for 15 to 100 guests.">
+<link rel="canonical" href="https://siliciousbysmunch.com/">
+<meta name="theme-color" content="#0E3B38">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="192x192" href="assets/icon-192.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="manifest" href="site.webmanifest">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Silicious by smunch · Made to order, served hot">
+<meta property="og:description" content="Takeaway and delivery kitchen in Noida. Pizzas, momos, Indo-Chinese and tikkas. Order on WhatsApp.">
+<meta property="og:url" content="https://siliciousbysmunch.com/">
+<meta property="og:image" content="https://siliciousbysmunch.com/assets/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..600&family=Manrope:wght@400..700&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Restaurant",
+  "name": "Silicious by smunch",
+  "url": "https://siliciousbysmunch.com/",
+  "logo": "https://siliciousbysmunch.com/assets/logo-badge-512.png",
+  "image": "https://siliciousbysmunch.com/assets/og-image.png",
+  "telephone": "+91-9821502255",
+  "email": "hello@siliciousbysmunch.com",
+  "servesCuisine": ["Indo-Chinese", "Pizza", "Burgers", "Fast food", "North Indian"],
+  "priceRange": "₹₹",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Shop No. 10, Sector 39",
+    "addressLocality": "Noida",
+    "addressRegion": "Uttar Pradesh",
+    "postalCode": "201303",
+    "addressCountry": "IN"
+  },
+  "openingHoursSpecification": [{
+    "@type": "OpeningHoursSpecification",
+    "dayOfWeek": ["Monday","Wednesday","Thursday","Friday","Saturday","Sunday"],
+    "opens": "13:00",
+    "closes": "23:30"
+  }],
+  "sameAs": [
+    "https://www.instagram.com/silicious.by.smunch/",
+    "https://www.facebook.com/silicious.by.smunch/",
+    "https://www.youtube.com/@silicious.by.smunch",
+    "https://x.com/SiliciousSmunch",
+    "https://share.google/A1XayKhfEc0dRfFh1"
+  ],
+  "hasMenu": "https://siliciousbysmunch.com/#menu"
+}
+</script>
+<style>
+:root{
+  --teal:#0E3B38; --teal-d:#0A2D2A; --cream:#F6EFE3; --cream-d:#EDE3D1;
+  --saffron:#EE8A1E; --walnut:#3A2416; --ink:#1C1A17; --sage:#7A9A62;
+  --on-dark:#F6EFE3; --on-dark-2:rgba(246,239,227,.74); --on-light-2:#5b554c;
+  --display:'Fraunces',Georgia,'Times New Roman',serif;
+  --body:'Manrope',system-ui,-apple-system,'Segoe UI',sans-serif;
+  --head:84px; --gut:clamp(20px,5vw,72px); --max:1280px;
+  --ease:cubic-bezier(.22,.61,.36,1);
+  --wl:max(var(--gut),calc((100vw - var(--max))/2 + var(--gut)));
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+html:not(.has-smoother){scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html:not(.has-smoother){scroll-behavior:auto}}
+body{margin:0;background:var(--teal);color:var(--ink);font:400 17px/1.6 var(--body);-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+img{max-width:100%;display:block}
+a{color:inherit}
+button,input,select,textarea{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--saffron);outline-offset:3px;border-radius:6px}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 var(--gut)}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.skip{position:fixed;left:12px;top:-60px;z-index:100;background:var(--saffron);color:var(--ink);padding:10px 16px;border-radius:999px;font-weight:700;text-decoration:none}
+.skip:focus{top:12px}
+h1,h2,h3{font-family:var(--display);font-weight:500;letter-spacing:-.015em;margin:0;font-variation-settings:'opsz' 120,'SOFT' 50}
+h2{font-size:clamp(36px,4.6vw,64px);line-height:1.04}
+.eyebrow{font:700 12px/1.2 var(--body);letter-spacing:.18em;text-transform:uppercase;margin:0 0 18px}
+.lede{font-size:clamp(17px,1.4vw,19px);max-width:34em;margin:18px 0 0}
+section{position:relative}
+.sec{padding:clamp(88px,11vw,160px) 0}
+.dark{background:var(--teal);color:var(--on-dark)}
+.dark .eyebrow{color:var(--saffron)}
+.light{background:var(--cream);color:var(--ink)}
+.light .eyebrow{color:var(--teal)}
+.light .lede{color:var(--on-light-2)}
+.dark .lede{color:var(--on-dark-2)}
+
+/* Buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 26px;border-radius:999px;border:1.5px solid transparent;font:700 15px/1 var(--body);text-decoration:none;cursor:pointer;transition:transform .25s var(--ease),background-color .25s,border-color .25s,color .25s}
+.btn svg{width:18px;height:18px;flex:none}
+.btn:hover{transform:translateY(-2px)}
+.btn-saffron{background:var(--saffron);color:var(--ink)}
+.btn-saffron:hover{background:#f59a33}
+.btn-line{border-color:rgba(246,239,227,.45);color:var(--on-dark)}
+.btn-line:hover{border-color:var(--on-dark);background:rgba(246,239,227,.06)}
+.btn-teal{background:var(--teal);color:var(--on-dark)}
+.btn-teal:hover{background:var(--teal-d)}
+.btn-line-d{border-color:rgba(28,26,23,.3);color:var(--ink)}
+.btn-line-d:hover{border-color:var(--ink)}
+.link{font-weight:700;text-decoration:none;border-bottom:1.5px solid currentColor;padding-bottom:2px}
+
+/* Header */
+.site-head{position:fixed;inset:0 0 auto 0;z-index:40;height:var(--head);display:flex;align-items:center;transition:background-color .35s,box-shadow .35s;color:var(--on-dark)}
+.site-head.solid{background:rgba(14,59,56,.92);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);box-shadow:0 1px 0 rgba(246,239,227,.08)}
+.site-head .wrap{display:flex;align-items:center;gap:28px;width:100%}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;margin-right:auto}
+.brand img{width:60px;height:60px;border-radius:50%;box-shadow:0 0 0 2px rgba(246,239,227,.12)}
+.brand b{font:600 24px/1 var(--display);letter-spacing:-.01em;display:block}
+.brand small{display:block;font:500 12px/1.2 var(--body);color:var(--on-dark-2);letter-spacing:.04em;margin-top:3px}
+.nav{display:flex;gap:30px}
+.nav a{font-weight:600;font-size:15px;text-decoration:none;color:var(--on-dark-2);transition:color .2s}
+.nav a:hover{color:var(--on-dark)}
+.site-head .btn{min-height:44px;padding:0 20px;font-size:14px}
+@media (max-width:900px){.nav a:not(.keep){display:none}.nav{gap:18px}}
+@media (max-width:520px){:root{--head:72px}.brand img{width:48px;height:48px}.brand b{font-size:21px}.brand{gap:10px}.nav{display:none}}
+
+/* Hero */
+.hero{height:100vh;min-height:620px;overflow:hidden;background:radial-gradient(120% 90% at 75% 55%,#14504b 0%,var(--teal) 55%,var(--teal-d) 100%);color:var(--on-dark)}
+.hero .stage{position:absolute;inset:0;z-index:1;touch-action:pan-y;cursor:grab}
+.hero .stage.drag{cursor:grabbing}
+.stage canvas{width:100%;height:100%;display:block}
+.stage .fallback{display:none}
+.stage.nogl .fallback{display:block;position:absolute;inset:0;overflow:hidden}
+.fallback .disc{position:absolute;right:calc(min(125vh,1200px)*-.5);top:50%;margin-top:calc(min(125vh,1200px)*-.5);width:min(125vh,1200px);aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,#6b4428,#3a2416 70%);box-shadow:0 0 0 14px #2a190d,0 40px 80px rgba(0,0,0,.5);position:relative}
+.fallback img{position:absolute;width:30%;border-radius:50%;filter:drop-shadow(0 10px 12px rgba(0,0,0,.45))}
+.hero-copy{position:relative;z-index:2;height:100%;display:flex;flex-direction:column;justify-content:center;padding-top:var(--head);padding-bottom:40px;pointer-events:none}
+.hero-copy > *{pointer-events:auto;max-width:min(560px,calc(100vw - min(56vh,560px) - var(--wl) - 48px))}
+.hero h1{font-size:clamp(46px,5.3vw,84px);line-height:.98;font-weight:500;letter-spacing:-.025em}
+.hero h1 em{font-style:italic;color:var(--saffron);font-weight:400}
+.turns{margin-top:clamp(28px,4vh,44px);border-top:1px solid rgba(246,239,227,.18);padding-top:20px}
+.turn-head{display:flex;align-items:center;gap:16px;margin-bottom:12px}
+.count{font:600 13px/1 var(--body);letter-spacing:.08em;color:var(--on-dark-2);font-variant-numeric:tabular-nums;min-width:52px}
+.dots{display:flex;gap:6px}
+.dots button{width:30px;height:32px;padding:0;border:0;background:none;cursor:pointer;position:relative}
+.dots button::after{content:"";position:absolute;left:0;right:0;top:15px;height:2px;border-radius:2px;background:rgba(246,239,227,.25);transition:background-color .3s}
+.dots button[aria-current="true"]::after{background:var(--saffron)}
+.lines{display:grid;grid-template-columns:minmax(0,1fr)}
+.line{grid-area:1/1;opacity:0;transform:translateY(10px);transition:opacity .45s var(--ease),transform .45s var(--ease),visibility 0s .45s;visibility:hidden}
+.line.on{opacity:1;transform:none;visibility:visible;transition-delay:0s}
+.line p{margin:0 0 8px;font:400 clamp(20px,1.8vw,24px)/1.35 var(--display);font-variation-settings:'opsz' 24}
+.line a{color:var(--saffron);font-weight:700;font-size:15px;text-decoration:none}
+.line a span{display:inline-block;transition:transform .25s}
+.line a:hover span{transform:translateX(4px)}
+.ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:clamp(24px,3.6vh,36px)}
+.hours{margin:18px 0 0;font-size:14px;color:var(--on-dark-2)}
+.hint{position:absolute;left:var(--wl);bottom:28px;z-index:2;font-size:13px;color:var(--on-dark-2);display:flex;align-items:center;gap:8px;pointer-events:none}
+.hint svg{width:16px;height:16px}
+@media (max-width:860px){
+  .hero{min-height:600px}
+  .hero{height:100svh}
+  .hero-copy > *{max-width:none}
+  .hero-copy{justify-content:flex-start;padding-top:calc(var(--head) + 22px);padding-bottom:0}
+  .hero h1{font-size:clamp(40px,11vw,58px)}
+  .turns{margin-top:22px;padding-top:16px}
+  .line p{font-size:19px}
+  .ctas{margin-top:20px;gap:10px}
+  .ctas .btn{min-height:48px;padding:0 20px}
+  .hours{margin-top:12px;font-size:13px}
+  .hint{display:none}
+}
+@media (max-width:480px){.ctas .btn-line{display:none}.ctas .btn-saffron{flex:1}}
+@media (max-width:860px) and (max-height:700px){.turns{margin-top:16px}.hero h1{font-size:38px}}
+
+/* Intro */
+.intro{padding:clamp(110px,14vw,200px) 0}
+.intro #intro-line{font:400 clamp(30px,3.9vw,56px)/1.16 var(--display);letter-spacing:-.015em;margin:0;max-width:20em;font-variation-settings:'opsz' 96}
+.intro #intro-line em{font-style:italic;color:var(--teal)}
+.intro .w{display:inline}
+
+/* Chef's picks */
+.picks{background:var(--teal-d);color:var(--on-dark);overflow:hidden}
+.picks-head{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;margin-bottom:clamp(36px,5vw,64px)}
+.picks-head .lede{margin:0;max-width:24em}
+.track{display:flex;gap:clamp(16px,2vw,28px);padding:0 var(--gut) 8px;overflow-x:auto;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;scrollbar-width:none}
+.track::-webkit-scrollbar{display:none}
+.picks.pinned .track{overflow:visible;scroll-snap-type:none;padding-right:var(--gut);width:max-content}
+.track::after{content:"";flex:0 0 1px}
+.pick{flex:0 0 min(78vw,360px);scroll-snap-align:start;background:rgba(246,239,227,.04);border:1px solid rgba(246,239,227,.1);border-radius:24px;padding:18px 18px 22px;display:flex;flex-direction:column}
+.pick .ph,.pick .img{aspect-ratio:1;border-radius:16px;margin-bottom:20px;display:grid;place-items:center;overflow:hidden}
+.pick .img{position:relative;background:#2a190d}
+.pick .img img{width:100%;height:100%;object-fit:cover;transition:transform .8s var(--ease)}
+.pick:hover .img img{transform:scale(1.04)}
+.sample{position:absolute;left:12px;bottom:12px;font:700 10px/1 var(--body);letter-spacing:.12em;text-transform:uppercase;background:rgba(10,45,42,.85);color:var(--on-dark);padding:7px 10px;border-radius:999px}
+.ph{border:1.5px dashed rgba(246,239,227,.3);color:var(--on-dark-2);text-align:center;font-size:13px;line-height:1.5;padding:16px;background:repeating-linear-gradient(135deg,rgba(246,239,227,.02) 0 12px,rgba(246,239,227,.05) 12px 24px)}
+.ph svg{width:30px;height:30px;margin:0 auto 8px;opacity:.7}
+.ph b{display:block;color:var(--on-dark);font-weight:700}
+.ph code{font-size:11px;opacity:.8}
+.pick h3{font-size:26px;line-height:1.12;display:flex;gap:10px;align-items:baseline}
+.pick p{color:var(--on-dark-2);font-size:15px;margin:10px 0 20px;flex:1}
+.pick .row{display:flex;justify-content:space-between;align-items:center}
+.pick .pp{font:600 22px/1 var(--display)}
+.add-pill{min-height:44px;padding:0 18px;border-radius:999px;border:0;background:var(--saffron);color:var(--ink);font-weight:700;font-size:14px;cursor:pointer;transition:transform .2s}
+.add-pill:hover{transform:translateY(-1px)}
+
+/* Menu */
+.menu-head{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap;margin-bottom:28px}
+.toggle{display:inline-flex;padding:4px;border-radius:999px;background:var(--cream-d)}
+.toggle button{border:0;background:none;min-height:42px;padding:0 20px;border-radius:999px;font-weight:700;font-size:14px;cursor:pointer;color:var(--on-light-2)}
+.toggle button[aria-pressed="true"]{background:var(--teal);color:var(--on-dark)}
+.cats-wrap{position:relative;z-index:5;background:var(--cream);margin:0 calc(var(--gut)*-1);padding:12px var(--gut);border-bottom:1px solid rgba(28,26,23,.08)}
+html:not(.has-smoother) .cats-wrap{position:sticky;top:var(--head)}
+.cats{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none}
+.cats::-webkit-scrollbar{display:none}
+.cats a{flex:none;text-decoration:none;font-weight:600;font-size:14px;padding:9px 16px;border-radius:999px;border:1px solid rgba(28,26,23,.14);color:var(--on-light-2);transition:all .2s;white-space:nowrap}
+.cats a:hover{border-color:var(--ink);color:var(--ink)}
+.cats a.on{background:var(--ink);border-color:var(--ink);color:var(--cream)}
+.price-note{font-size:14px;color:var(--on-light-2);margin:18px 0 0}
+#menu-grid{columns:2;column-gap:clamp(40px,6vw,96px);margin-top:36px}
+.cat{break-inside:avoid;padding-bottom:44px;scroll-margin-top:150px}
+.cat h3{font-size:30px;margin-bottom:12px;display:flex;align-items:baseline;gap:14px}
+.cat h3::after{content:"";flex:1;height:1px;background:rgba(28,26,23,.15);transform:translateY(-6px)}
+.item{display:flex;align-items:center;gap:12px;padding:9px 0;border-bottom:1px solid rgba(28,26,23,.06)}
+.item .name{font-weight:600;font-size:16px;line-height:1.35}
+.item .lead{flex:1;border-bottom:1px dotted rgba(28,26,23,.25);transform:translateY(-4px);min-width:12px}
+.item .price{font-weight:700;font-variant-numeric:tabular-nums;font-size:15px}
+.mark{flex:none;width:14px;height:14px;border:1.5px solid;border-radius:3px;position:relative;display:inline-block}
+.mark::after{content:"";position:absolute;inset:2.5px;border-radius:50%;background:currentColor}
+.mark.veg{color:#3f7a3a}.mark.non{color:#b3261e}.mark.egg{color:#c07a10}
+.mark.mix{color:var(--on-light-2);border-style:dashed}.mark.mix::after{display:none}
+.tag{display:inline-block;margin-left:8px;font:700 10px/1 var(--body);letter-spacing:.1em;text-transform:uppercase;color:var(--teal);vertical-align:2px}
+.add{flex:none;width:36px;height:36px;border-radius:50%;border:1.5px solid var(--teal);background:transparent;color:var(--teal);font-size:20px;line-height:1;cursor:pointer;transition:background-color .2s,color .2s}
+.add:hover{background:var(--teal);color:var(--cream)}
+.variants{display:flex;flex-wrap:wrap;gap:8px;padding:6px 0 12px 26px}
+.chip{border:1px solid rgba(14,59,56,.35);background:transparent;border-radius:999px;min-height:36px;padding:0 14px;font-size:13px;font-weight:600;cursor:pointer;color:var(--teal);transition:all .2s}
+.chip:hover{background:var(--teal);color:var(--cream);border-color:var(--teal)}
+.legend{display:flex;flex-wrap:wrap;gap:18px;font-size:13px;color:var(--on-light-2);align-items:center}
+.legend span{display:inline-flex;gap:8px;align-items:center}
+@media (max-width:760px){#menu-grid{columns:1}.picks-head{flex-direction:column;align-items:flex-start}}
+
+/* Story */
+.story{background:var(--cream-d)}
+.story-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(40px,7vw,110px);align-items:center}
+.story-art{max-width:440px;width:100%;justify-self:center}
+@media (max-width:860px){.story-art{max-width:280px;justify-self:start}}
+.story-art .logo{aspect-ratio:1/1;border-radius:24px;background:var(--cream);display:grid;place-items:center;padding:12%}
+.story-art .logo img{width:100%;height:100%;object-fit:contain;aspect-ratio:1/1}
+.story-art .ph{aspect-ratio:4/5;border-radius:24px;border-color:rgba(28,26,23,.25);color:var(--on-light-2);background:repeating-linear-gradient(135deg,rgba(28,26,23,.02) 0 12px,rgba(28,26,23,.045) 12px 24px)}
+.story-art .ph b{color:var(--ink)}
+.story p{color:var(--on-light-2);max-width:32em}
+.story p + p{margin-top:14px}
+@media (max-width:860px){.story-grid{grid-template-columns:1fr}.story-art{order:2}}
+
+/* Catering */
+.cater-grid{display:grid;grid-template-columns:1fr minmax(0,520px);gap:clamp(40px,7vw,110px);align-items:start}
+.ticks{list-style:none;padding:0;margin:30px 0 0;display:grid;gap:14px}
+.ticks li{display:flex;gap:12px;color:var(--on-dark-2)}
+.ticks svg{width:20px;height:20px;color:var(--saffron);flex:none;margin-top:3px}
+.form{background:rgba(246,239,227,.05);border:1px solid rgba(246,239,227,.12);border-radius:24px;padding:clamp(22px,3vw,36px);display:grid;gap:16px}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.form label{display:grid;gap:7px;font-size:13px;font-weight:600;color:var(--on-dark-2)}
+.form input,.form select,.form textarea{width:100%;min-height:48px;border-radius:12px;border:1px solid rgba(246,239,227,.2);background:rgba(10,45,42,.6);color:var(--on-dark);padding:10px 14px;font-size:16px}
+.form textarea{min-height:96px;resize:vertical}
+.form select option{color:var(--ink)}
+.form input:focus,.form select:focus,.form textarea:focus{outline:none;border-color:var(--saffron)}
+.form .btn{width:100%;margin-top:4px}
+.form .note{font-size:13px;color:var(--on-dark-2);margin:0}
+@media (max-width:860px){.cater-grid{grid-template-columns:1fr}}
+@media (max-width:420px){.row2{grid-template-columns:1fr}}
+
+/* Find us */
+.visit-grid{display:grid;grid-template-columns:1.3fr 1fr 1fr 1fr;gap:clamp(28px,4vw,56px);margin-top:56px;border-top:1px solid rgba(28,26,23,.15);padding-top:36px}
+.visit-grid h3{font:700 12px/1 var(--body);letter-spacing:.16em;text-transform:uppercase;color:var(--teal);margin-bottom:14px}
+.visit-grid p{margin:0;font-size:16px}
+.visit-grid a{text-decoration-thickness:1px;text-underline-offset:3px}
+.visit-btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:40px}
+@media (max-width:900px){.visit-grid{grid-template-columns:1fr 1fr}}
+@media (max-width:520px){.visit-grid{grid-template-columns:1fr}}
+
+/* Footer */
+footer{background:var(--teal-d);color:var(--on-dark-2);padding:56px 0 110px;font-size:14px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:24px;justify-content:space-between;align-items:center}
+footer .big{font:400 clamp(28px,3vw,40px)/1 var(--display);color:var(--on-dark);font-style:italic}
+.social{display:flex;gap:10px}
+.social a{width:44px;height:44px;border-radius:50%;border:1px solid rgba(246,239,227,.2);display:grid;place-items:center;color:var(--on-dark);transition:background-color .2s}
+.social a:hover{background:rgba(246,239,227,.08)}
+.social svg{width:18px;height:18px}
+footer .copy{width:100%;margin:12px 0 0;padding-top:24px;border-top:1px solid rgba(246,239,227,.1)}
+
+/* Basket */
+.cartbar{position:fixed;left:50%;bottom:calc(16px + env(safe-area-inset-bottom));transform:translate(-50%,140%);z-index:45;border:0;border-radius:999px;background:var(--ink);color:var(--cream);min-height:54px;padding:0 24px;font-weight:700;font-size:15px;box-shadow:0 16px 40px rgba(0,0,0,.35);cursor:pointer;transition:transform .4s var(--ease);white-space:nowrap;max-width:calc(100vw - 32px)}
+.cartbar.show{transform:translate(-50%,0)}
+.cartbar b{color:var(--saffron)}
+.cartbar.added{animation:pop .4s var(--ease)}
+@keyframes pop{50%{transform:translate(-50%,0) scale(1.05)}}
+dialog.cart{border:0;border-radius:24px;padding:0;width:min(520px,calc(100vw - 24px));max-height:calc(100svh - 32px);background:var(--cream);color:var(--ink)}
+dialog.cart::backdrop{background:rgba(10,30,28,.6)}
+.cart-in{padding:28px;display:grid;gap:14px;position:relative}
+.cart h2{font-size:32px}
+.xclose{position:absolute;top:14px;right:14px;width:44px;height:44px;border-radius:50%;border:0;background:var(--cream-d);font-size:24px;cursor:pointer}
+.cline{display:flex;align-items:center;gap:12px;padding:10px 0;border-bottom:1px solid rgba(28,26,23,.08)}
+.cline .n{flex:1;font-weight:600}
+.qty{display:flex;align-items:center;gap:8px}
+.qty button{width:34px;height:34px;border-radius:50%;border:1px solid rgba(28,26,23,.25);background:none;cursor:pointer;font-size:18px}
+.cline .lp{min-width:64px;text-align:right;font-weight:700}
+.seg{display:flex;padding:4px;border-radius:999px;background:var(--cream-d)}
+.seg button{flex:1;border:0;background:none;min-height:42px;border-radius:999px;font-weight:700;cursor:pointer}
+.seg button[aria-pressed="true"]{background:var(--teal);color:var(--cream)}
+.ctotal{display:flex;justify-content:space-between;font:600 22px/1 var(--display)}
+.cart label{display:grid;gap:6px;font-size:13px;font-weight:600;color:var(--on-light-2)}
+.cart input,.cart textarea{min-height:46px;border-radius:12px;border:1px solid rgba(28,26,23,.2);padding:10px 12px;background:#fff;font-size:16px}
+.cart textarea{min-height:76px}
+.cnote{font-size:13px;color:var(--on-light-2);margin:0}
+
+/* Reveal */
+.js-motion [data-reveal]{opacity:0;transform:translateY(28px)}
+@media (prefers-reduced-motion:reduce){.line,.cartbar{transition:none}}
+</style>
+</head>
+<body>
+<a class="skip" href="#menu">Skip to the menu</a>
+
+<header class="site-head" id="head">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="Silicious by smunch, back to top">
+      <img src="assets/logo-badge.svg" alt="" width="60" height="60">
+      <span><b>Silicious</b><small>by smunch</small></span>
+    </a>
+    <nav class="nav" aria-label="Main">
+      <a href="#menu" class="keep">Menu</a>
+      <a href="#picks">Chef's picks</a>
+      <a href="#catering">Catering</a>
+      <a href="#visit">Find us</a>
+    </nav>
+    <a class="btn btn-saffron" href="#menu">Order now</a>
+  </div>
+</header>
+
+<div id="smooth-wrapper"><div id="smooth-content">
+<main>
+  <section class="hero" id="top" aria-labelledby="hero-title">
+    <div class="stage" id="stage" aria-hidden="true">
+      <canvas></canvas>
+      <div class="fallback"><div class="disc">
+        <img src="assets/plates/plate-pizza.webp" alt="" style="left:35%;top:4%">
+        <img src="assets/plates/plate-momos.webp" alt="" style="left:6%;top:40%">
+        <img src="assets/plates/plate-noodles.webp" alt="" style="left:64%;top:40%">
+        <img src="assets/plates/plate-burger.webp" alt="" style="left:35%;top:66%">
+      </div></div>
+    </div>
+    <div class="wrap hero-copy">
+      <p class="eyebrow">Takeaway &amp; delivery · Noida</p>
+      <h1 id="hero-title">Made to order,<br>served <em>hot.</em></h1>
+      <div class="turns">
+        <div class="turn-head">
+          <span class="count" id="count" aria-hidden="true">01 / 05</span>
+          <div class="dots" role="group" aria-label="Turn the table">
+            <button type="button" aria-label="Turn 1" aria-current="true"></button><button type="button" aria-label="Turn 2"></button><button type="button" aria-label="Turn 3"></button><button type="button" aria-label="Turn 4"></button><button type="button" aria-label="Turn 5"></button>
+          </div>
+        </div>
+        <div class="lines" id="lines" aria-live="polite">
+          <div class="line on"><p>Pizzas, momos, rolls and Indo-Chinese, cooked when you order.</p><a href="#menu">See the menu <span>→</span></a></div>
+          <div class="line"><p>Six dishes the chef would order himself.</p><a href="#picks">Chef's picks <span>→</span></a></div>
+          <div class="line"><p>A small kitchen with a big appetite for good food.</p><a href="#story">Our story <span>→</span></a></div>
+          <div class="line"><p>Hosting 15 to 100 guests? We'll bring the food.</p><a href="#catering">Catering <span>→</span></a></div>
+          <div class="line"><p>Order direct on WhatsApp and skip the app.</p><a href="#menu">Start your order <span>→</span></a></div>
+        </div>
+      </div>
+      <div class="ctas">
+        <a class="btn btn-saffron js-wa" href="https://wa.me/919821502255" data-msg="Hi Silicious! I'd like to order"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.8-1.1-4.6-4-4.8-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6-.3.3c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.7-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.3Z"/></svg>Order on WhatsApp</a>
+        <a class="btn btn-line" href="#menu">See the menu</a>
+      </div>
+      <p class="hours">Open 1 PM – 11:30 PM · Closed Tuesdays</p>
+    </div>
+    <p class="hint" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 12a9 9 0 1 0 3-6.7"/><path d="M3 4v5h5"/></svg>Scroll or drag to turn the table</p>
+  </section>
+
+  <section class="intro light" aria-label="About the food">
+    <div class="wrap">
+      <p class="eyebrow">Silicious by smunch</p>
+      <p id="intro-line">Nothing here waits under a heat lamp. Your pizza goes into the oven, your momos into the steamer and your noodles onto a hot wok <em>when you order.</em></p>
+    </div>
+  </section>
+
+  <section class="picks sec" id="picks" aria-labelledby="picks-title">
+    <div class="wrap picks-head">
+      <div>
+        <p class="eyebrow">Chef's recommendations</p>
+        <h2 id="picks-title" data-reveal>Saurabh's picks</h2>
+      </div>
+      <p class="lede" data-reveal>The dishes we're proudest of. Tap Add to put one in your order.</p>
+    </div>
+    <div class="track" id="track"></div>
+  </section>
+
+  <section class="light sec" id="menu" aria-labelledby="menu-title">
+    <div class="wrap">
+      <div class="menu-head">
+        <div>
+          <p class="eyebrow">Everything cooked fresh</p>
+          <h2 id="menu-title" data-reveal>The menu</h2>
+        </div>
+        <div class="toggle" role="group" aria-label="Show prices for">
+          <button type="button" data-mode="takeaway" aria-pressed="true">Takeaway</button>
+          <button type="button" data-mode="delivery" aria-pressed="false">Delivery</button>
+        </div>
+      </div>
+      <div class="cats-wrap" id="cats-wrap"><nav class="cats" id="cats" aria-label="Menu categories"></nav></div>
+      <p class="price-note" id="price-note"></p>
+      <div id="menu-grid"></div>
+      <div class="legend">
+        <span><i class="mark veg"></i>Veg</span><span><i class="mark egg"></i>Egg</span><span><i class="mark non"></i>Non-veg</span>
+        <span>Delivery prices cover packaging and delivery. Pick up from the counter to pay less.</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="story light sec" id="story" aria-labelledby="story-title">
+    <div class="wrap story-grid">
+      <div class="story-art" data-reveal>
+        <div class="logo"><img src="assets/logo-badge.svg" alt="Silicious by smunch logo" width="300" height="300"></div>
+      </div>
+      <div>
+        <p class="eyebrow">Our story</p>
+        <h2 data-reveal>Made fresh, made with care</h2>
+        <p class="lede" style="margin-top:28px">Silicious is a takeaway and delivery kitchen run by Saurabh: a passionate cook and a natural host who genuinely cares whether you enjoyed your food.</p>
+        <p>We keep it simple. Fresh ingredients, generous portions, honest prices, and food that tastes like someone made it just for you. Because someone did.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="dark sec" id="catering" aria-labelledby="cater-title">
+    <div class="wrap cater-grid">
+      <div>
+        <p class="eyebrow">Party &amp; event catering</p>
+        <h2 id="cater-title" data-reveal>Catering for 15 to 100 guests</h2>
+        <p class="lede">Birthdays, family functions, house parties, office events and get-togethers. Tell us the date, headcount and what you'd like, and we'll send a menu and quote.</p>
+        <ul class="ticks">
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg>Custom menus from our full range, veg and non-veg</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg>Delivered hot to your venue, ready to serve</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg>Gatherings of 15 to 100 guests</li>
+        </ul>
+      </div>
+      <form class="form" id="cater-form" novalidate data-reveal>
+        <div class="row2">
+          <label>Your name<input name="name" autocomplete="name" required></label>
+          <label>Phone<input name="phone" type="tel" autocomplete="tel" inputmode="tel" required></label>
+        </div>
+        <div class="row2">
+          <label>Event date<input name="date" type="date" required></label>
+          <label>Guests<input name="guests" type="number" min="15" max="100" inputmode="numeric" placeholder="15 to 100" required></label>
+        </div>
+        <div class="row2">
+          <label>Occasion<select name="occasion"><option>Birthday</option><option>Family function</option><option>House party</option><option>Kitty party</option><option>Office event</option><option>Get-together</option><option>Other</option></select></label>
+          <label>Food preference<select name="pref"><option>Veg + Non-veg</option><option>Veg only</option><option>Non-veg heavy</option></select></label>
+        </div>
+        <label>Location &amp; anything else<textarea name="notes" placeholder="Venue or area, dishes you'd love, serving time…"></textarea></label>
+        <button class="btn btn-saffron" type="submit">Send enquiry on WhatsApp</button>
+        <p class="note">Opens WhatsApp with your details filled in. We reply during opening hours (1 PM – 11:30 PM, closed Tuesdays).</p>
+      </form>
+    </div>
+  </section>
+
+  <section class="light sec" id="visit" aria-labelledby="visit-title">
+    <div class="wrap">
+      <p class="eyebrow">Find us</p>
+      <h2 id="visit-title" data-reveal>Come hungry, leave happy.</h2>
+      <div class="visit-grid">
+        <div><h3>Address</h3><p>Shop No. 10, Sector 39<br>Noida, Uttar Pradesh 201303</p></div>
+        <div><h3>Hours</h3><p>1:00 PM – 11:30 PM<br>Closed on Tuesdays</p></div>
+        <div><h3>Call</h3><p><a href="tel:+919821502255">98215 02255</a></p></div>
+        <div><h3>Email</h3><p><a href="mailto:hello@siliciousbysmunch.com">hello@siliciousbysmunch.com</a></p></div>
+      </div>
+      <div class="visit-btns">
+        <a class="btn btn-teal" href="https://share.google/A1XayKhfEc0dRfFh1" target="_blank" rel="noopener">Get directions</a>
+        <a class="btn btn-line-d" href="https://share.google/A1XayKhfEc0dRfFh1" target="_blank" rel="noopener">Review us on Google</a>
+        <a class="btn btn-line-d" href="https://www.instagram.com/silicious.by.smunch/" target="_blank" rel="noopener">Follow on Instagram</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span class="big">Fresh. Delicious. Fast.</span>
+    <div class="social">
+      <a href="https://www.instagram.com/silicious.by.smunch/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg></a>
+      <a href="https://www.facebook.com/silicious.by.smunch/" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M14 8h3V4h-3c-2.8 0-4 1.7-4 4.3V10H7v4h3v8h4v-8h3l1-4h-4V8.6c0-.4.3-.6.6-.6Z"/></svg></a>
+      <a href="https://www.youtube.com/@silicious.by.smunch" target="_blank" rel="noopener" aria-label="YouTube"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.6 7.2a2.5 2.5 0 0 0-1.8-1.8C18.2 5 12 5 12 5s-6.2 0-7.8.4A2.5 2.5 0 0 0 2.4 7.2 26 26 0 0 0 2 12a26 26 0 0 0 .4 4.8 2.5 2.5 0 0 0 1.8 1.8C5.8 19 12 19 12 19s6.2 0 7.8-.4a2.5 2.5 0 0 0 1.8-1.8A26 26 0 0 0 22 12a26 26 0 0 0-.4-4.8ZM10 15V9l5.2 3L10 15Z"/></svg></a>
+      <a href="https://x.com/SiliciousSmunch" target="_blank" rel="noopener" aria-label="X (Twitter)"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.8 3h3.1l-6.8 7.7L22 21h-6.2l-4.9-6.3L5.3 21H2.2l7.2-8.3L1.9 3h6.4l4.4 5.8L17.8 3Zm-1.1 16.2h1.7L7.4 4.7H5.6l11.1 14.5Z"/></svg></a>
+      <a class="js-wa" href="https://wa.me/919821502255" data-msg="Hi Silicious!" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.8-1.1-4.6-4-4.8-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6-.3.3c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.7-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.3Z"/></svg></a>
+    </div>
+    <p class="copy">© <span id="yr">2026</span> Silicious by smunch · Shop No. 10, Sector 39, Noida 201303</p>
+  </div>
+</footer>
+</div></div>
+
+<script src="assets/vendor/gsap.min.js" defer></script>
+<script src="assets/vendor/ScrollTrigger.min.js" defer></script>
+<script src="assets/vendor/ScrollSmoother.min.js" defer></script>
+<script src="assets/site.js" defer></script>
+<script type="importmap">{"imports":{"three":"./assets/vendor/three.module.min.js"}}</script>
+<script type="module" src="assets/table3d.js"></script>
+</body>
+</html>

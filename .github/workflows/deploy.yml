@@ -1,0 +1,67 @@
+# Deploys the site to the VPS.
+#   push to `staging`    -> https://staging.siliciousbysmunch.com
+#   push to `production` -> https://siliciousbysmunch.com
+# `develop` is for work in progress and is never deployed.
+#
+# Repository secrets needed (Settings > Secrets and variables > Actions):
+#   VPS_HOST         server IP or hostname
+#   VPS_USER         deploy user created by deploy/setup-vps.sh (default: deploy)
+#   VPS_SSH_KEY      private key whose public half is in that user's authorized_keys
+#   VPS_PORT         optional, SSH port (default 22)
+#   VPS_KNOWN_HOSTS  optional but recommended: output of `ssh-keyscan <VPS_HOST>`
+
+name: Deploy
+
+on:
+  push:
+    branches: [staging, production]
+  workflow_dispatch:
+
+concurrency:
+  group: deploy-${{ github.ref_name }}
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    if: github.ref_name == 'staging' || github.ref_name == 'production'
+    runs-on: ubuntu-latest
+    env:
+      TARGET: ${{ github.ref_name }}
+      VPS_HOST: ${{ secrets.VPS_HOST }}
+      VPS_USER: ${{ secrets.VPS_USER }}
+      VPS_PORT: ${{ secrets.VPS_PORT }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Check the site
+        run: |
+          test -f site/index.html
+          test -f site/menu/index.html
+          node --check site/assets/site.js
+          node --input-type=module --check < site/assets/table3d.js
+
+      - name: Keep staging out of search engines
+        if: env.TARGET == 'staging'
+        run: |
+          printf 'User-agent: *\nDisallow: /\n' > site/robots.txt
+          rm -f site/sitemap.xml
+
+      - name: Set up SSH
+        env:
+          KEY: ${{ secrets.VPS_SSH_KEY }}
+          KNOWN: ${{ secrets.VPS_KNOWN_HOSTS }}
+        run: |
+          mkdir -p ~/.ssh && chmod 700 ~/.ssh
+          printf '%s\n' "$KEY" > ~/.ssh/deploy_key && chmod 600 ~/.ssh/deploy_key
+          if [ -n "$KNOWN" ]; then printf '%s\n' "$KNOWN" > ~/.ssh/known_hosts
+          else ssh-keyscan -p "${VPS_PORT:-22}" -H "$VPS_HOST" > ~/.ssh/known_hosts; fi
+
+      - name: Upload to the VPS
+        run: |
+          rsync -az --delete --delay-updates \
+            -e "ssh -i ~/.ssh/deploy_key -p ${VPS_PORT:-22}" \
+            site/ "${VPS_USER:-deploy}@${VPS_HOST}:/var/www/siliciousbysmunch/${TARGET}/"
+
+      - name: Done
+        run: |
+          if [ "$TARGET" = production ]; then echo "Live at https://siliciousbysmunch.com"; else echo "Live at https://staging.siliciousbysmunch.com"; fi
