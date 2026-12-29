@@ -13,16 +13,19 @@
 
   // ---------- Menu data: takeaway (counter) prices ----------
   var MENU = [
-    ['Pizzas', [['Margherita Pizza','veg',159],['Farmhouse Pizza','veg',179],['Paneer Tikka Pizza','veg',189],['Chicken Tikka Pizza','non',199],['Chicken Kebab Pizza','non',199]]],
-    ['Burgers', [['Veg Burger','veg',89],['Egg Burger','egg',99],['Paneer Burger','veg',109],['Chicken Burger','non',149]]],
-    ['Sandwiches', [['Coleslaw Sandwich','veg',109],['Tandoori Paneer Sandwich','veg',129],['Chicken Sandwich','non',159],['English Vegetable Sandwich','veg',149]]],
-    ['Pasta', [['Veg Pasta','veg',169],['Chicken Pasta','non',179]]],
-    ['Momos', [['Steam Momos','mix',[80,100,120]],['Tandoori Momos','mix',[100,120,140]],['Kurkure Momos','mix',[149,159,169]],['Fried Momos','mix',[99,109,119]]]],
+    ['Pizzas', [['Margherita Pizza','veg',159],['Farmhouse Pizza','veg',189],['Paneer Tikka Pizza','veg',199],['Chicken Tikka Pizza','non',199],['Chicken Kebab Pizza','non',219]]],
+    ['Burgers', [['Veg Burger','veg',89],['Egg Burger','egg',99],['Paneer Burger','veg',119],['Chicken Burger','non',149]]],
+    ['Burger Combos (fries + Coke)', [['Veg Burger Combo','veg',159],['Paneer Burger Combo','veg',189],['Chicken Burger Combo','non',219]]],
+    ['Kulcha Combos', [['Keema Kulcha','non',159],['Egg Bhurji Kulcha','egg',109],['Paneer Bhurji Kulcha','veg',159]]],
+    ['Momos', [['Steam Momos','mix',[89, 109, 129]],['Tandoori Momos','mix',[109, 129, 149]],['Kurkure Momos','mix',[149, 159, 169]],['Fried Momos','mix',[109, 129, 139]]]],
     ['Rolls', [['Veg Roll','veg',89],['Egg Roll','egg',99],['Paneer Roll','veg',119],['Chicken Roll','non',129]]],
-    ['Wraps', [['Veg Wrap','veg',100],['Paneer Wrap','veg',120],['Chicken Wrap','non',150]]],
-    ['Noodles / Fried Rice', [['Veg','veg',120],['Veg Chilli Garlic','veg',130],['Egg Noodles','egg',140],['Paneer','veg',150],['Chicken','non',170],['Chicken Egg','non',180],['Chicken Chilli','non',190]]],
-    ['Starters', [['French Fries','veg',100],['Peri Peri Fries','veg',120],['Spring Roll','veg',140],['Chilli Potato','veg',160],['Honey Chilli Potato','veg',180],['Masala Chaap','veg',189],['Veg Manchurian','veg',189],['Mushroom Tikka','veg',199],['Loaded Nachos','veg',199],['Malai Chaap','veg',220],['Paneer Tikka','veg',230],['Chilli Paneer','veg',250],['Chicken Seekh Kebab','non',225],['Chilli Chicken','non',240],['Chicken Lollipop','non',250],['Chicken Tikka','non',260]]],
-    ['Beverages', [['Hot Tea','veg',[15,25]],['Hot Coffee','veg',49],['Ice Tea','veg',60],['Cold Coffee','veg',80],['Mojito','veg',90]]]
+    ['Wraps', [['Veg Wrap','veg',119],['Paneer Wrap','veg',139],['Chicken Wrap','non',149]]],
+    ['Pasta', [['Veg Pasta','veg',169],['Chicken Pasta','non',179]]],
+    ['Starters', [['French Fries','veg',100],['Peri Peri Fries','veg',120],['Spring Roll','veg',140],['Chilli Potato','veg',160],['Honey Chilli Potato','veg',180],['Veg Manchurian (Dry)','veg',189],['Chilli Paneer','veg',199],['Loaded Nachos','veg',199],['Chilli Chicken','non',229]]],
+    ['Tandoor Se', [['Masala Chaap','veg',189],['Malai Chaap','veg',199],['Mushroom Tikka','veg',199],['Paneer Tikka','veg',229],['Chicken Seekh Kebab','non',229],['Chicken Tikka','non',260]]],
+    ['Noodles', [['Veg Noodles','veg',120],['Veg Chilli Garlic Noodles','veg',129],['Egg Noodles','egg',140],['Paneer Noodles','veg',149],['Chicken Noodles','non',169],['Chicken Egg Noodles','non',189],['Chicken Chilli Noodles','non',190]]],
+    ['Fried Rice', [['Veg Fried Rice','veg',120],['Veg Chilli Garlic Fried Rice','veg',130],['Egg Fried Rice','egg',139],['Paneer Fried Rice','veg',150],['Chicken Fried Rice','non',169],['Chicken Egg Fried Rice','non',189],['Chicken Chilli Fried Rice','non',190]]],
+    ['Beverages', [['Hot Tea','veg',[15, 25]],['Hot Coffee','veg',49],['Ice Tea','veg',60],['Cold Coffee','veg',80],['Mojito','veg',90]]]
   ];
   // Delivery = takeaway + 30%, rounded up to end in 0, 5 or 9
   var MARKUP = 0.30;
