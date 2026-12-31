@@ -23,6 +23,8 @@
     ['Pasta', [['Veg Pasta','veg',169],['Chicken Pasta','non',179]]],
     ['Starters', [['French Fries','veg',100],['Peri Peri Fries','veg',120],['Spring Roll','veg',140],['Chilli Potato','veg',160],['Honey Chilli Potato','veg',180],['Veg Manchurian (Dry)','veg',189],['Chilli Paneer','veg',199],['Loaded Nachos','veg',199],['Chilli Chicken','non',229]]],
     ['Tandoor Se', [['Masala Chaap','veg',189],['Malai Chaap','veg',199],['Mushroom Tikka','veg',199],['Paneer Tikka','veg',229],['Chicken Seekh Kebab','non',229],['Chicken Tikka','non',260]]],
+    ['North Indian', [['Dal Tadka','veg',190],['Dal Makhani','veg',210],['Mix Veg','veg',220],['Kadai Paneer','veg',250],['Shahi Paneer','veg',250],['Egg Curry (2 pcs)','egg',180],['Butter Chicken','non',[250, 480]],['Kadai Chicken','non',[280, 510]],['Chicken Curry','non',320]]],
+    ['Breads', [['Tandoori Roti','veg',12],['Butter Tandoori Roti','veg',15]]],
     ['Noodles', [['Veg Noodles','veg',120],['Veg Chilli Garlic Noodles','veg',129],['Egg Noodles','egg',140],['Paneer Noodles','veg',149],['Chicken Noodles','non',169],['Chicken Egg Noodles','non',189],['Chicken Chilli Noodles','non',190]]],
     ['Fried Rice', [['Veg Fried Rice','veg',120],['Veg Chilli Garlic Fried Rice','veg',130],['Egg Fried Rice','egg',139],['Paneer Fried Rice','veg',150],['Chicken Fried Rice','non',169],['Chicken Egg Fried Rice','non',189],['Chicken Chilli Fried Rice','non',190]]],
     ['Beverages', [['Hot Tea','veg',[15, 25]],['Hot Coffee','veg',49],['Ice Tea','veg',60],['Cold Coffee','veg',80],['Mojito','veg',90]]]
@@ -33,7 +35,7 @@
   function price(base, m){ return m==='delivery' ? r059(base*(1+MARKUP)) : base; }
   function slug(s){ return s.toLowerCase().replace(/[^a-z0-9]+/g,'-'); }
   function esc(s){ return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/"/g,'&quot;'); }
-  var VARIANTS = { mix:['Veg','Paneer','Chicken'], 'Hot Tea':['Regular','Large'] };
+  var VARIANTS = { mix:['Veg','Paneer','Chicken'], 'Hot Tea':['Regular','Large'], 'Butter Chicken':['Half','Full'], 'Kadai Chicken':['Half','Full'] };
   function variantNames(it){ return VARIANTS[it[0]] || VARIANTS[it[1]] || []; }
   function findItem(name){ var f=null; MENU.forEach(function(c){ c[1].forEach(function(it){ if(it[0]===name) f=it; }); }); return f; }
 
